@@ -21,8 +21,9 @@ Here are some ideas to get you started:
 
 **I'm Audinarey | Security Engineer**
 
-- [Cantina Profile](https://cantina.xyz/u/Audinarey)
+- [HackenProof Profile](https://hackenproof.com/hackers/audinarey)
 - [Sherlock Profile](https://audits.sherlock.xyz/watson/Audinarey)
+- [Cantina Profile](https://cantina.xyz/u/Audinarey)
 
 ---
 
