@@ -43,7 +43,7 @@ Also
 - **Security research & tooling** (manual review, fuzzing, invariant testing, PoCs)
 
 ---
-
+## 🛠️ Public Bug Bounty, CTFs and Code Review
 - [HackenProof Profile](https://hackenproof.com/hackers/audinarey)
 - [Sherlock Profile](https://audits.sherlock.xyz/watson/Audinarey)
 - [Cantina Profile](https://cantina.xyz/u/Audinarey)
