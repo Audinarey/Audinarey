@@ -42,6 +42,7 @@ Also
 - **Cross-chain and non-EVM systems** (Cosmos SDK, CosmWasm, Solana, Aptos, TON, Polkadot)
 - **Security research & tooling** (manual review, fuzzing, invariant testing, PoCs)
 
+---
 
 - [HackenProof Profile](https://hackenproof.com/hackers/audinarey)
 - [Sherlock Profile](https://audits.sherlock.xyz/watson/Audinarey)
