@@ -21,10 +21,6 @@ Here are some ideas to get you started:
 
 **I'm Audinarey | Security Engineer**
 
-- [HackenProof Profile](https://hackenproof.com/hackers/audinarey)
-- [Sherlock Profile](https://audits.sherlock.xyz/watson/Audinarey)
-- [Cantina Profile](https://cantina.xyz/u/Audinarey)
-
 ---
 
 ## 👋 About Me
@@ -45,6 +41,11 @@ Also
 - **Smart contract security & audits** (DeFi, bridges, account abstraction, yield protocols)
 - **Cross-chain and non-EVM systems** (Cosmos SDK, CosmWasm, Solana, Aptos, TON, Polkadot)
 - **Security research & tooling** (manual review, fuzzing, invariant testing, PoCs)
+
+
+- [HackenProof Profile](https://hackenproof.com/hackers/audinarey)
+- [Sherlock Profile](https://audits.sherlock.xyz/watson/Audinarey)
+- [Cantina Profile](https://cantina.xyz/u/Audinarey)
 
 
 ---
