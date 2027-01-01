@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 ###
 
 
-**I'm Audinarey, Smart Contract Security Researcher | Web3 Security Engineer**
+**I'm Audinarey | Security Engineer**
 
 - [Cantina Profile](https://cantina.xyz/u/Audinarey)
 - [Sherlock Profile](https://audits.sherlock.xyz/watson/Audinarey)
@@ -28,11 +28,18 @@ Here are some ideas to get you started:
 
 ## 👋 About Me
 
-I’m a Web3 Security Engineer with experience securing high value web3 production protocols across EVM and non-EVM ecosystems with a strong background in design-level and implementation-level security reviews for complex DeFi systems, including AMMs, CDP, cross-chain infrastructure and financially sensitive logic. Combines deep protocol knowledge with an adversarial mindset, extensive use of Foundry and Hardhat and close collaboration with engineers and researchers to harden protocols from inception through production.
+Senior Application Security Engineer and Security Researcher experienced in securing production systems across web applications, APIs, backend services, cloud environments, and mobile applications. Strong expertise in penetration testing, vulnerability research, secure code reviews, threat modeling, and architectural security assessments. Proven ability to identify and prioritize complex security risks, drive remediation, and embed security into development workflows through DevSecOps, automated security testing, and secure SDLC practices. Experienced in technical leadership and strengthening application security across engineering teams.
 
 I value collaboration, clear communication during audits, working closely with engineering teams to assess exploitability, prioritize risk and land practical fixes.
 
 My Experience spans:
+- penetration testing,
+- vulnerability research,
+- secure code reviews,
+- threat modeling, and
+- architectural security assessments
+
+Also
 
 - **Smart contract security & audits** (DeFi, bridges, account abstraction, yield protocols)
 - **Cross-chain and non-EVM systems** (Cosmos SDK, CosmWasm, Solana, Aptos, TON, Polkadot)
@@ -42,12 +49,7 @@ My Experience spans:
 ---
 
 ## 🛠️ Technical Focus
-
-### Smart Contract & Protocol Security
-- Manual audits, threat modeling and exploit development  
-- Foundry-based simulations with production-like assumptions  
-- Account Abstraction (ERC-4337), bundlers, UserOps  
-- Transient storage (EIP-1153), gas & state-model edge cases  
+  
 
 ### Ecosystem Languages
 <div align="left">
@@ -72,7 +74,7 @@ My Experience spans:
 
 > *Security is not just about finding bugs — it’s about understanding systems deeply enough to know where they can fail.*
 
-## 🔍 Selected Work
+## 🔍 Selected Public Code reviews
 
 ### SIGMA PRIME
 
